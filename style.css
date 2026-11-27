@@ -116,10 +116,50 @@ header{
     gap: 10px;
     padding: 100px 0px;
 }
+/* Қисми тамос (Contact) */
+.sec5{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #F9F9F9;
+    padding: 120px 0;
+    border-top: 1px solid #69B99D;
+}
+.sec5-right{
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+.contact-item{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.contact-item i{
+    color: #69B99D;
+    font-size: 20px;
+}
+.contact-item p{
+    color: #767676;
+    font-size: 16px;
+    margin: 0;
+}
 
-
-
-
+/* Поёнсаҳифа (Footer) */
+footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #69B99D;
+    padding: 60px 120px;
+}
+.footer-right{
+    display: flex;
+    gap: 32px;
+    color: #FFFFFF;
+    font-size: 22px;
+    cursor: pointer;
+}
 @media(max-width: 500px){
     .list{
         display: none;
@@ -166,6 +206,18 @@ header{
         max-width: 327px;
         margin: auto;
         height: 302px;
+    }
+    .sec5{
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 60px 24px;
+        gap: 60px;
+    }
+    footer{
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 60px 24px;
+        gap: 32px;
     }
     
 }
