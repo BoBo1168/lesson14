@@ -53,7 +53,8 @@ header{
     flex-direction: column;
     align-items: center;
     margin-top: 100px;
-    line-height: 0;
+    background-color: #F9F9F9;
+    padding-bottom: 30px;
 }
 
 .sec3 p{
@@ -69,7 +70,7 @@ header{
     text-align: center;
     width: 352px;
     height: 352px;
-    box-shadow: 10px 10px 20px #F1F1F1; 
+    box-shadow: 20px 20px 30px #F1F1F1; 
     border-top-left-radius: 8px;
     border-top-right-radius: 8px;
     border-bottom: 7px solid #69B99D;
@@ -80,6 +81,40 @@ header{
     padding: 90px;
     background-color: #F9F9F9;
     border-bottom: 1px solid #69B99D;
+}
+.head2{
+    text-align: center;
+    padding-top: 90px;
+    font-size: 30px;
+}
+.sec4-box{
+    width: 544px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    border-radius: 4px;
+    box-shadow: 2px 2px 5px lightgrey;
+    padding-bottom: 25px;
+}
+.sec4{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.fa-solid{
+    color: #69B99D;
+}
+.dot{
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: gray;
+}
+.dots{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 100px 0px;
 }
 
 
@@ -123,6 +158,14 @@ header{
     .sec3-head{
         line-height: 30px;
         text-align: center;
+    }
+    .sec4{
+        flex-direction: column;
+    }
+    .sec4-box{
+        max-width: 327px;
+        margin: auto;
+        height: 302px;
     }
     
 }
