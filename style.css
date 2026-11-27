@@ -22,14 +22,7 @@ header{
     align-items: center;
 
 }
-@media(max-width: 550px){
-    .list{
-        display: none;
-    }
-    .menu{
-        display: block;
-    }
-}
+
 .sec1{
     display: flex;
     justify-content: space-evenly;
@@ -47,8 +40,45 @@ header{
     border: none;
     border-radius: 10px;
 }
-@media(max-width: 550px){
+.sec2{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 80px;
+    padding: 120px 0;
+    border-bottom: 1px solid #69B99D;
+}
+
+
+
+@media(max-width: 500px){
+    .list{
+        display: none;
+    }
+    .menu{
+        display: block;
+    }
     .sec1{
         flex-direction: column-reverse;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        justify-content: center;
     }
+    .sec2{
+        flex-direction: column;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        justify-content: center;
+    }
+
+    .img1{
+        max-width: 350px;
+        margin: auto;
+    }
+    
+    .sec2-text{
+        padding: 10px;
+    }
+    
+
 }
